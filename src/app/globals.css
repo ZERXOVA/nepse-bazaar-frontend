@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f5f8f6;
+  --color-card: #ffffff;
+  --color-primary: #15965d;
+  --color-dark: #14532d;
+  --color-light: #dcfce7;
+  --color-ink: #172b23;
+  --color-muted: #5f7268;
+  --color-negative: #c93d47;
+  --color-line: #e5ece7;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-mono: "Roboto Mono Variable", ui-monospace, monospace;
+}
+
+body { background: var(--color-bg); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+button:not(:disabled), [role="tab"] { cursor: pointer; }
+/* Reports page: the page still scrolls, but its scrollbar is not drawn. */
+html:has(.hide-page-scrollbar) { scrollbar-width: none; }
+html:has(.hide-page-scrollbar)::-webkit-scrollbar { display: none; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
