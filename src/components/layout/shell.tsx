@@ -12,6 +12,7 @@ import {
   Menu,
   Star,
   Wallet,
+  BrainCircuit,
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -32,6 +33,7 @@ const NAV = [
   ["watchlist", "Watchlist", Star],
   ["analytics", "Analytics", BarChart3],
   ["reports", "Reports", FileText],
+  ["predictions", "Predictions", BrainCircuit],
   ["announcements", "Announcements", Megaphone],
 ] as const;
 
