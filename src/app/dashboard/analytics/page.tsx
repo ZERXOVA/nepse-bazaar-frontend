@@ -50,7 +50,6 @@ export default function Page() {
               <>
                 <Details items={[["Concentration risk", label(r.level.toLowerCase())], ["Largest holding", `${num(r.largest_holding_percent)}%`],
                   ["Diversification score", num(r.diversification_score)]]} />
-                <p className="mt-2 text-xs text-muted">{r.note}</p>
               </>
             )}
           </Query>
